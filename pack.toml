@@ -1,16 +1,17 @@
 name = "Fossils 'n Fuels"
 author = "Creatures5"
-version = "0.5.0"
+version = "0.6.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "ea8f44b721e0a21fa3f16b1a01fe912484d4918b7b8c52026bf653d9842b3579"
+hash = "f2f2a8260816f0e3d1e159a5296aea407e94c38e50709d93966962acd88eb4f8"
 
 [versions]
 fabric = "0.19.3"
 minecraft = "1.20.1"
+unsup = "1.1.6"
 
 [options]
 acceptable-game-versions = []

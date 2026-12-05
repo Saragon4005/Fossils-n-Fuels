@@ -144,6 +144,11 @@ hash = "f211617c87549801f11c98281fd663c641cb49eba77fe7cd4e2489d8120d601b"
 metafile = true
 
 [[files]]
+file = "mods/distanthorizons.pw.toml"
+hash = "86f2754ec4d5e3ae392e53bacd0d8ecb77b83c037f64236002edf4e757d0776f"
+metafile = true
+
+[[files]]
 file = "mods/dragonlib.pw.toml"
 hash = "cacada9983f62859211369ec3eef4e351057de9eb1803520110998ca558b681a"
 metafile = true
@@ -387,3 +392,7 @@ metafile = true
 file = "mods/zoomify.pw.toml"
 hash = "22c02ada89e65c16cfce0a4c69f05e9dd56a085cbd4e4160ec57cdc4d78385b8"
 metafile = true
+
+[[files]]
+file = "unsup.toml"
+hash = "05ef0945c52ce2ef96a798db912b93285846b3763a2e80e9deb3c6234675b6ab"

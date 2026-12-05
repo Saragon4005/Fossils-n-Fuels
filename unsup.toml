@@ -1,0 +1,7 @@
+[distant_horizons.hard_mode]
+name = "Distant Horizons"
+side = "both"
+choices = ["distant_horizons_off", "distant_horizons_on"]
+
+[metafile.distanthorizons]
+flavors = "distant_horizons_on"
