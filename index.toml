@@ -15,7 +15,7 @@ metafile = true
 
 [[files]]
 file = "mods/analog.pw.toml"
-hash = "e04302a1716ff30376c6faec16f511aa0c4f4a681dc29875de4f63b5ddfc9a5c"
+hash = "cc5447b6472cef3b8df55133b267d60679c6c948ba16a5b0c90a5fc69a361f7b"
 metafile = true
 
 [[files]]
