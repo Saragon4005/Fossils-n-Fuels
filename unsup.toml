@@ -1,4 +1,4 @@
-[distant_horizons.hard_mode]
+[flavor_groups.distant_horizons]
 name = "Distant Horizons"
 side = "both"
 choices = ["distant_horizons_off", "distant_horizons_on"]
