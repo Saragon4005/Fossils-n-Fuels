@@ -11,7 +11,7 @@ hash = "f2f2a8260816f0e3d1e159a5296aea407e94c38e50709d93966962acd88eb4f8"
 [versions]
 fabric = "0.19.3"
 minecraft = "1.20.1"
-unsup = "1.1.6"
+unsup = "1.3.0"
 
 [options]
 acceptable-game-versions = []
