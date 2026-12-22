@@ -1,13 +1,13 @@
 name = "Immersive Aircraft"
-filename = "immersive_aircraft-1.4.1+1.20.1-fabric.jar"
+filename = "immersive_aircraft-1.5.0+1.20.1-fabric.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/x3HZvrj6/versions/jAWG2esy/immersive_aircraft-1.4.1%2B1.20.1-fabric.jar"
+url = "https://cdn.modrinth.com/data/x3HZvrj6/versions/dNHanmFP/immersive_aircraft-1.5.0%2B1.20.1-fabric.jar"
 hash-format = "sha512"
-hash = "68be9083fbe9ffc3d6405295ca1f15459c7a8219f8afcfdbc87ef95afe8bc296c2e13149f9a26e9a638c367abb1f58a819825c440f2f509d9c30f18c291f5997"
+hash = "8f24d81924bad74ddd5763169f10c4cc44d912b0317d01bc4881d9605fd51cb1d68955589c34163933a95a4cc3755de4bf90f57dabb71770c66f778ceb1d4e9b"
 
 [update]
 [update.modrinth]
 mod-id = "x3HZvrj6"
-version = "jAWG2esy"
+version = "dNHanmFP"

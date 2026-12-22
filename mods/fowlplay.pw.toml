@@ -1,13 +1,13 @@
 name = "Fowl Play"
-filename = "fowlplay-1.2.3+1.20.1-fabric.jar"
+filename = "fowlplay-1.2.4+1.20.1-fabric.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/WpXfePbg/versions/siHXK749/fowlplay-1.2.3%2B1.20.1-fabric.jar"
+url = "https://cdn.modrinth.com/data/WpXfePbg/versions/jz0l1dXa/fowlplay-1.2.4%2B1.20.1-fabric.jar"
 hash-format = "sha512"
-hash = "60fb99e3091f3d4b001857133791f14095ea6d2240c8a6999873beeb3fe0bbb5ae5bbfe14d574c24535eff1a4cfe71c698543a668226fed1c361cc48575ed34e"
+hash = "a7786218527c05aebb8b652e1e26a3879960682593757a7e8d321442cf40a61ba278f3a32ba5b08c4ba5420132785d169d709741734e0ce25f3c619c92ca55b9"
 
 [update]
 [update.modrinth]
 mod-id = "WpXfePbg"
-version = "siHXK749"
+version = "jz0l1dXa"

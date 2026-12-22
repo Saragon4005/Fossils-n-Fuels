@@ -1,12 +1,12 @@
 name = "Fossils 'n Fuels"
 author = "Creatures5"
-version = "0.6.0"
+version = "1.0.0-rc.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "6bbaf4f7f41c86ff869eb5f0e19fec86886d0b98ccb8a1f00a697315e33340d4"
+hash = "07c970ecbd3d83aebd304d7775caeed8a28f59b28fe4b9e1fbf6223359a54b1c"
 
 [versions]
 fabric = "0.19.3"
