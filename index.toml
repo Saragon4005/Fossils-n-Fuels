@@ -185,7 +185,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-language-kotlin.pw.toml"
-hash = "df3067d110b603115321ce67f9839cdbd9d7105551215b8e354f8d058fa8511d"
+hash = "2a760e528bf27c3eb4ae7c06200d91ee9c2849295addaa2add05495c7dee9528"
 metafile = true
 
 [[files]]
@@ -235,7 +235,7 @@ metafile = true
 
 [[files]]
 file = "mods/jei.pw.toml"
-hash = "581b41c02ec0f08b36c84845649838a392048fb51696b8060ff7eb7096e48408"
+hash = "0921353de13954f399d52d26ef7a9d3ce093779b62227e32c8a5774ac0ae5876"
 metafile = true
 
 [[files]]
@@ -245,7 +245,7 @@ metafile = true
 
 [[files]]
 file = "mods/kiss-a-friend.pw.toml"
-hash = "36b7ae2284a30812ce0210b2c7988b8d80a3b2a8a29161951d4641703f3028e3"
+hash = "25538327a07acc95de2a7092746e89965ec7c6ace2d4591d67c5db3d64358663"
 metafile = true
 
 [[files]]
