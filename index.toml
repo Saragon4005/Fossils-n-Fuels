@@ -224,6 +224,11 @@ hash = "a169f49ca1f01c48f70cf85988fd60aab0c26b72ba773d09d1149391b09a7a12"
 metafile = true
 
 [[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "a75c2c0263f55ef125b2a9bac8caa6f5a48d929815c2631ddd958c06a648995f"
+metafile = true
+
+[[files]]
 file = "mods/immersive-aircraft.pw.toml"
 hash = "919969b15fd2afe506cdccc1d3007a4a33b762bfe09dc3f2144cc4184f3e918e"
 metafile = true
